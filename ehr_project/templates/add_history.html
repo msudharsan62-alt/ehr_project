@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block content %}
+
+<form method="POST" enctype="multipart/form-data" class="p-5">
+
+<input name="hospital" placeholder="Hospital" class="form-control mb-2">
+<input name="issue" placeholder="Issue" class="form-control mb-2">
+<input name="medicine" placeholder="Medicine" class="form-control mb-2">
+
+<input type="file" name="file" class="form-control mb-3">
+
+<button class="btn btn-success">Save</button>
+
+</form>
+
+{% endblock %}

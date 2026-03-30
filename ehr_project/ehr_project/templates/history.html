@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% block content %}
+
+<h3>History ({{patient}})</h3>
+
+<table class="table">
+<tr><th>Condition</th><th>Notes</th></tr>
+
+{% for h in records %}
+<tr>
+<td>{{h[2]}}</td>
+<td>{{h[3]}}</td>
+</tr>
+{% endfor %}
+
+</table>
+
+{% endblock %}

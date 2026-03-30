@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% block content %}
+
+<div class="center-box">
+<div class="card p-4" style="width:350px;color:black;">
+
+<form method="POST">
+<input name="phone" placeholder="Phone" class="form-control mb-2" required>
+<input type="password" name="password" placeholder="Password" class="form-control mb-2" required>
+
+<select name="role" class="form-control mb-3" required>
+<option value="">Select Role</option>
+<option value="doctor">Doctor</option>
+<option value="patient">Patient</option>
+</select>
+
+<button class="btn btn-primary w-100">Login</button>
+</form>
+
+<a href="/select_role">Create Account</a>
+
+</div>
+</div>
+
+{% endblock %}

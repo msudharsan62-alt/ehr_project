@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Edit Profile</h2>
+<form method="POST">
+  <input type="text" name="name" placeholder="Full Name">
+  <input type="email" name="email" placeholder="Email">
+  <input type="text" name="address" placeholder="Address">
+  <button class="btn" type="submit">Save</button>
+</form>
+{% endblock %}

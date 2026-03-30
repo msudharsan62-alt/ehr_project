@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% block content %}
+
+<table class="table table-dark">
+<tr><th>Hospital</th><th>Issue</th><th>Action</th></tr>
+
+{% for h in data %}
+<tr>
+<td>{{h[2]}}</td>
+<td>{{h[3]}}</td>
+<td>
+<a href="/edit_history/{{h[0]}}" class="btn btn-warning">Edit</a>
+</td>
+</tr>
+{% endfor %}
+
+</table>
+
+{% endblock %}

@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block content %}
+
+<table class="table table-dark">
+<tr><th>Hospital</th><th>Issue</th><th>File</th></tr>
+
+{% for h in data %}
+<tr>
+<td>{{h[2]}}</td>
+<td>{{h[3]}}</td>
+<td><a href="/file/{{h[5]}}" target="_blank">Open</a></td>
+</tr>
+{% endfor %}
+
+</table>
+
+{% endblock %}

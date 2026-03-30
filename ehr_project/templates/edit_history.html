@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block content %}
+
+<form method="POST" class="p-5">
+
+<input name="hospital" value="{{data[2]}}" class="form-control mb-2">
+<input name="issue" value="{{data[3]}}" class="form-control mb-2">
+<input name="medicine" value="{{data[4]}}" class="form-control mb-2">
+
+<button class="btn btn-success">Update</button>
+
+</form>
+
+{% endblock %}
